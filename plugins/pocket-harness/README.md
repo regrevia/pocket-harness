@@ -13,13 +13,12 @@
 
 ## 安装
 
-```bash
-# 1. 放进本地插件目录
-rsync -a --delete plugins/pocket-harness/ ~/.dsh/plugins/pocket-harness/
-
-# 2. 装进 desktop profile（也可以让 agent 调 plugin_manager）
-#    plugin_manager action=install_bundle target=~/.dsh/plugins/pocket-harness
+```sh
+dsh plugin --profile desktop add pocket-harness   # 桌面版
+dsh plugin --profile web add pocket-harness       # dsh web
 ```
+
+改本机代码时走本地目录：`rsync -a --delete plugins/pocket-harness/ ~/.dsh/plugins/pocket-harness/`，再让 agent 调 `plugin_manager action=install_bundle`。
 
 首次安装要让桌面端重读 `cordis.patch.yml`（重启 App 一次）。之后改代码不用重启，把插件关一下再开即可：
 
