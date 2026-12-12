@@ -122,6 +122,10 @@ plugin_manager action=set_plugin target=include:pocket-harness enabled=false
 
 删 `~/.dsh/plugins/pocket-harness/` 与 `~/.dsh/pet-voice/` 即可，仓库外无残留。
 
+## 收录声明
+
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
+
 ## 同一作者的其它插件
 
 这里发布的其它 DSH 插件与各自的安装行：<https://regrevia.com/plugins/>
