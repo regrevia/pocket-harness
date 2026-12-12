@@ -1,0 +1,18 @@
+{
+  "name": "pocket-harness",
+  "version": "0.3.7",
+  "private": true,
+  "description": "Carry the DeepSeek Harness on your computer in your pocket: sessions, projects, tools and goals are all still there.",
+  "license": "MIT",
+  "homepage": "https://github.com/regrevia/pocket-harness",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/regrevia/pocket-harness.git"
+  },
+  "engines": {
+    "node": ">=22.15.0",
+    "dsh": ">=0.2.0"
+  },
+  "dshPackageDirectory": "plugins/pocket-harness",
+  "scripts": {}
+}
