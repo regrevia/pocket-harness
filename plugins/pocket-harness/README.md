@@ -122,6 +122,16 @@ plugin_manager action=set_plugin target=include:pocket-harness enabled=false
 
 删 `~/.dsh/plugins/pocket-harness/` 与 `~/.dsh/pet-voice/` 即可，仓库外无残留。
 
+## 同一作者的其它插件
+
+这里发布的其它 DSH 插件与各自的安装行：<https://regrevia.com/plugins/>
+
+想把看得见和能动手的一整套一次装齐，一条命令带四个（`envoy-dsh`、`oxrail-dsh`、`dsh-unlag`、`dsh-inner-browser-use`）：
+
+```bash
+dsh plugin --profile desktop add dsh-regrevia
+```
+
 ## 许可
 
 MIT。像素素材由本项目生成，同样 MIT。
