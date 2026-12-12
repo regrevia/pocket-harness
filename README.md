@@ -29,7 +29,13 @@ rsync -a --delete plugins/pocket-harness/ ~/.dsh/plugins/pocket-harness/
 # 重启一次桌面端，让它重读 cordis.patch.yml
 ```
 
-装了 `dsh` 命令行的话，也可以 `dsh plugin add pocket-harness@latest`。
+装了 `dsh` 命令行的话，也可以直接装：
+
+```bash
+dsh plugin --profile desktop add pocket-harness   # 桌面版
+dsh plugin --profile web add pocket-harness       # dsh web
+```
+
 装好后桌面端侧栏出现「Pocket Harness」面板。
 
 **2. 电脑上出配对码**
